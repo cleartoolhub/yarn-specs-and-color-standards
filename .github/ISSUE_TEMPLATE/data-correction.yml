@@ -1,0 +1,41 @@
+name: Data Correction / Errata Report
+description: Report an inaccurate specification, outdated standard, or missing reference entry for Yarn Physical Specs & Color Calibration.
+title: "[Correction] "
+labels: ["data-correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping verify **Yarn Physical Specs & Color Calibration** reference data maintained by ClearToolHub.
+        Please cite a primary authoritative source so maintainers can audit and reproduce the fix.
+  - type: input
+    id: record_id
+    attributes:
+      label: Affected Record ID / Name
+      description: Which entry, model, code jurisdiction, or item needs updating?
+      placeholder: "e.g., stylecraft-special-dk or shade code 1005 Cream"
+    validations:
+      required: true
+  - type: textarea
+    id: current_vs_expected
+    attributes:
+      label: Current Value vs. Expected Value
+      description: Specify the exact field(s), current value in our dataset, and corrected value with units.
+      placeholder: "Field: ...\nCurrent: ...\nExpected: ..."
+    validations:
+      required: true
+  - type: textarea
+    id: authoritative_source
+    attributes:
+      label: Primary Authoritative Source
+      description: Provide official standard section, owner's manual page, datasheet URL, or verifiable public specification.
+      placeholder: "e.g., Official Stylecraft / Lion Brand / Hobbii product specification page"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Context (Optional)
+      description: Regional exceptions, measurement tolerances, or version/model-year distinctions.
+    validations:
+      required: false

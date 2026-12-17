@@ -1,0 +1,26 @@
+id,brand,name,weightClass,weightCategoryNumber,skeinWeightG,skeinLengthM,skeinLengthYd,fiberContent,fiberCategory,recommendedHookMm,fullCatalogColorwayCount
+stylecraft-special-dk,Stylecraft,Special DK,DK,3,100,295,322,100% Premium Acrylic,Acrylic,4,125
+stylecraft-special-aran,Stylecraft,Special Aran,Aran,4,100,196,214,100% Premium Acrylic,Acrylic,5,51
+stylecraft-special-chunky,Stylecraft,Special Chunky,Chunky,5,100,144,157,100% Premium Acrylic,Acrylic,6,51
+paintbox-yarns-simply-dk,Paintbox Yarns,Simply DK,DK,3,100,276,302,100% Acrylic,Acrylic,4,85
+paintbox-yarns-cotton-dk,Paintbox Yarns,Cotton DK,DK,3,50,125,137,100% Cotton,Cotton,4,81
+paintbox-yarns-simply-aran,Paintbox Yarns,Simply Aran,Aran,4,100,184,201,100% Acrylic,Acrylic,5,65
+red-heart-super-saver,Red Heart,Super Saver,Worsted,4,198,333,364,100% Acrylic,Acrylic,5.5,69
+caron-simply-soft,Caron,Simply Soft,Worsted,4,170,288,315,100% Acrylic,Acrylic,5,48
+caron-one-pound,Caron,One Pound,Worsted,4,454,742,812,100% Acrylic,Acrylic,5,46
+bernat-blanket,Bernat,Blanket,Super Bulky,6,300,201,220,100% Polyester Chenille,Chenille,8,38
+lion-brand-heartland,Lion Brand,Heartland,Worsted,4,142,230,251,100% Acrylic,Acrylic,6,56
+lion-brand-pound-of-love,Lion Brand,Pound of Love,Worsted,4,454,932,1020,100% Premium Acrylic,Acrylic,5.5,52
+lion-brand-24-7-cotton,Lion Brand,24/7 Cotton,Worsted,4,100,170,186,100% Mercerized Cotton,Cotton,4,71
+lion-brand-basic-stitch,Lion Brand,Basic Stitch Anti-Pilling,Worsted,4,100,170,185,100% Anti-Pilling Acrylic,Acrylic,5.5,58
+hobbii-friends-cotton-8-4,Hobbii,Friends Cotton 8/4,Fingering,1,50,160,175,100% Cotton,Cotton,3,105
+hobbii-friends-cotton-8-8,Hobbii,Friends Cotton 8/8,DK,3,50,75,82,100% Cotton,Cotton,4,80
+hobbii-rainbow-cotton-8-8,Hobbii,Rainbow Cotton 8/8,DK,3,50,75,82,100% Cotton,Cotton,4,50
+hobbii-amigo,Hobbii,Amigo,DK,3,50,175,191,100% HB Acrylic,Acrylic,4,60
+scheepjes-catona,Scheepjes,Catona,Fingering,1,50,125,137,100% Mercerized Cotton,Cotton,3,150
+scheepjes-colour-crafter,Scheepjes,Colour Crafter,DK,3,100,300,328,100% Anti-Pilling Acrylic,Acrylic,4,93
+drops-paris,DROPS,Paris,Aran,4,50,75,82,100% Cotton,Cotton,5,57
+drops-karisma,DROPS,Karisma,DK,3,50,100,109,100% Superwash Wool,Wool,4,52
+cascade-220-superwash,Cascade Yarns,220 Superwash,Worsted,4,100,200,220,100% Superwash Wool,Wool,4.5,100
+yarnart-jeans,YarnArt,Jeans,DK,3,50,160,175,"55% Cotton, 45% Polyacrylic",Blend,3.5,64
+knit-picks-brava-worsted,Knit Picks,Brava Worsted,Worsted,4,100,200,218,100% Premium Acrylic,Acrylic,5.5,50

@@ -1,0 +1,251 @@
+id,lineId,brand,lineName,weightClass,shadeCode,shadeName,hex,cielabL,cielabA,cielabB,colorFamily
+stylecraft-special-dk-1001,stylecraft-special-dk,Stylecraft,Special DK,DK,1001,White,#E8E9E7,92.222,-0.69,0.851,White & Cream
+stylecraft-special-dk-1034,stylecraft-special-dk,Stylecraft,Special DK,DK,1034,Sherbet,#B1E5E4,87.478,-16.749,-4.959,Teal & Aqua
+stylecraft-special-dk-1084,stylecraft-special-dk,Stylecraft,Special DK,DK,1084,Magenta,#C466AC,56.307,46.588,-20.754,Pink & Rose
+stylecraft-special-dk-1132,stylecraft-special-dk,Stylecraft,Special DK,DK,1132,Shrimp,#FB7064,64.18,52.243,32.907,Red
+stylecraft-special-dk-1302,stylecraft-special-dk,Stylecraft,Special DK,DK,1302,Denim,#3B5877,36.443,-1.389,-20.906,Blue
+stylecraft-special-dk-1723,stylecraft-special-dk,Stylecraft,Special DK,DK,1723,Tomato,#9E2C17,36.242,45.963,39.356,Red
+stylecraft-special-dk-1828,stylecraft-special-dk,Stylecraft,Special DK,DK,1828,Boysenberry,#86294F,32.303,42.885,-1.025,Pink & Rose
+stylecraft-special-dk-1853,stylecraft-special-dk,Stylecraft,Special DK,DK,1853,Clementine,#FCA646,75.086,23.768,60.501,Orange & Terracotta
+stylecraft-special-dk-2178,stylecraft-special-dk,Stylecraft,Special DK,DK,2178,North Sea,#5C808C,51.389,-9.505,-10.542,Teal & Aqua
+stylecraft-special-dk-2194,stylecraft-special-dk,Stylecraft,Special DK,DK,2194,Honey Mix,#A98447,57.457,6.913,37.929,Orange & Terracotta
+stylecraft-special-aran-1001,stylecraft-special-aran,Stylecraft,Special Aran,Aran,1001,White,#E7E8E4,91.821,-1.044,1.823,White & Cream
+stylecraft-special-aran-1011,stylecraft-special-aran,Stylecraft,Special Aran,Aran,1011,Midnight,#1C202B,12.314,1.428,-7.953,Grey & Black
+stylecraft-special-aran-1029,stylecraft-special-aran,Stylecraft,Special Aran,Aran,1029,Copper,#A1452E,41.268,36.629,32.282,Red
+stylecraft-special-aran-1065,stylecraft-special-aran,Stylecraft,Special Aran,Aran,1065,Meadow,#9AA365,64.966,-13.266,31.153,Yellow & Gold
+stylecraft-special-aran-1084,stylecraft-special-aran,Stylecraft,Special Aran,Aran,1084,Magenta,#C265AB,55.806,46.306,-20.966,Pink & Rose
+stylecraft-special-aran-1241,stylecraft-special-aran,Stylecraft,Special Aran,Aran,1241,Fondant,#C6668B,55.457,42.355,-2.775,Pink & Rose
+stylecraft-special-aran-1425,stylecraft-special-aran,Stylecraft,Special Aran,Aran,1425,Emperor,#2E1A36,13.145,16.042,-14.423,Purple & Lavender
+stylecraft-special-aran-1725,stylecraft-special-aran,Stylecraft,Special Aran,Aran,1725,Sage,#65A08D,61.507,-23.667,3.849,Teal & Aqua
+stylecraft-special-aran-1832,stylecraft-special-aran,Stylecraft,Special Aran,Aran,1832,Mushroom,#D0B8B8,76.771,8.548,3.138,Pink & Rose
+stylecraft-special-aran-2091,stylecraft-special-aran,Stylecraft,Special Aran,Aran,2091,Red Pepper,#7A0B1B,25.129,44.942,23.423,Red
+stylecraft-special-chunky-1001,stylecraft-special-chunky,Stylecraft,Special Chunky,Chunky,1001,White,#EAEBE6,92.849,-1.217,2.303,White & Cream
+stylecraft-special-chunky-1011,stylecraft-special-chunky,Stylecraft,Special Chunky,Chunky,1011,Midnight,#191D27,10.79,1.157,-7.388,Grey & Black
+stylecraft-special-chunky-1029,stylecraft-special-chunky,Stylecraft,Special Chunky,Chunky,1029,Copper,#A3462F,41.805,36.954,32.414,Red
+stylecraft-special-chunky-1065,stylecraft-special-chunky,Stylecraft,Special Chunky,Chunky,1065,Meadow,#A1A972,67.403,-11.939,27.5,Yellow & Gold
+stylecraft-special-chunky-1084,stylecraft-special-chunky,Stylecraft,Special Chunky,Chunky,1084,Magenta,#C365AB,55.939,46.619,-20.749,Pink & Rose
+stylecraft-special-chunky-1241,stylecraft-special-chunky,Stylecraft,Special Chunky,Chunky,1241,Fondant,#DD6F92,60.623,46.578,1.092,Pink & Rose
+stylecraft-special-chunky-1425,stylecraft-special-chunky,Stylecraft,Special Chunky,Chunky,1425,Emperor,#2F1A37,13.346,16.675,-14.813,Purple & Lavender
+stylecraft-special-chunky-1725,stylecraft-special-chunky,Stylecraft,Special Chunky,Chunky,1725,Sage,#5F9B89,59.599,-23.805,3.31,Teal & Aqua
+stylecraft-special-chunky-1832,stylecraft-special-chunky,Stylecraft,Special Chunky,Chunky,1832,Mushroom,#CFB7B7,76.407,8.557,3.142,Pink & Rose
+stylecraft-special-chunky-2091,stylecraft-special-chunky,Stylecraft,Special Chunky,Chunky,2091,Red Pepper,#7B1521,26.328,42.993,20.944,Red
+paintbox-yarns-simply-dk-100,paintbox-yarns-simply-dk,Paintbox Yarns,Simply DK,DK,100,Paper White,#EBEBEC,93.073,0.178,-0.483,White & Cream
+paintbox-yarns-simply-dk-109,paintbox-yarns-simply-dk,Paintbox Yarns,Simply DK,DK,109,Soft Fudge,#C88F68,64.101,16.976,29.271,Orange & Terracotta
+paintbox-yarns-simply-dk-119,paintbox-yarns-simply-dk,Paintbox Yarns,Simply DK,DK,119,Blood Orange,#FD7317,64.332,48.561,68.065,Orange & Terracotta
+paintbox-yarns-simply-dk-128,paintbox-yarns-simply-dk,Paintbox Yarns,Simply DK,DK,128,Lime Green,#B0B33C,70.731,-16.001,57.803,Yellow & Gold
+paintbox-yarns-simply-dk-137,paintbox-yarns-simply-dk,Paintbox Yarns,Simply DK,DK,137,Midnight Blue,#1E214A,14.724,12.504,-26.042,Blue
+paintbox-yarns-simply-dk-147,paintbox-yarns-simply-dk,Paintbox Yarns,Simply DK,DK,147,Pansy Purple,#6D4192,36.19,35.172,-37.565,Purple & Lavender
+paintbox-yarns-simply-dk-156,paintbox-yarns-simply-dk,Paintbox Yarns,Simply DK,DK,156,Neon Pink,#F42880,54.36,77.463,3.041,Pink & Rose
+paintbox-yarns-simply-dk-66,paintbox-yarns-simply-dk,Paintbox Yarns,Simply DK,DK,66,Glorious Gold,#E9981E,69.383,21.873,68.84,Orange & Terracotta
+paintbox-yarns-simply-dk-76,paintbox-yarns-simply-dk,Paintbox Yarns,Simply DK,DK,76,Maroon Red,#8A052E,28.671,51.336,15.911,Pink & Rose
+paintbox-yarns-simply-dk-85,paintbox-yarns-simply-dk,Paintbox Yarns,Simply DK,DK,85,Pastel Green,#C9E5B4,87.848,-17.888,20.895,Green & Sage
+paintbox-yarns-cotton-dk-401,paintbox-yarns-cotton-dk,Paintbox Yarns,Cotton DK,DK,401,Paper White,#ECECEE,93.449,0.356,-0.966,White & Cream
+paintbox-yarns-cotton-dk-410,paintbox-yarns-cotton-dk,Paintbox Yarns,Cotton DK,DK,410,Soft Fudge,#CC9A7B,67.562,14.62,23.526,Orange & Terracotta
+paintbox-yarns-cotton-dk-419,paintbox-yarns-cotton-dk,Paintbox Yarns,Cotton DK,DK,419,Seville Orange,#FE9F10,73.487,26.777,75.959,Orange & Terracotta
+paintbox-yarns-cotton-dk-428,paintbox-yarns-cotton-dk,Paintbox Yarns,Cotton DK,DK,428,Racing Green,#284833,27.64,-17.289,8.982,Green & Sage
+paintbox-yarns-cotton-dk-437,paintbox-yarns-cotton-dk,Paintbox Yarns,Cotton DK,DK,437,Dolphin Blue,#688AB2,56.42,-1.343,-24.778,Blue
+paintbox-yarns-cotton-dk-445,paintbox-yarns-cotton-dk,Paintbox Yarns,Cotton DK,DK,445,Rich Mauve,#5D3B6E,30.834,25.114,-23.795,Purple & Lavender
+paintbox-yarns-cotton-dk-454,paintbox-yarns-cotton-dk,Paintbox Yarns,Cotton DK,DK,454,Blush Pink,#F3C0C2,82.191,18.517,5.983,Pink & Rose
+paintbox-yarns-cotton-dk-467,paintbox-yarns-cotton-dk,Paintbox Yarns,Cotton DK,DK,467,Pine Green,#98A892,67.093,-9.823,9.48,Green & Sage
+paintbox-yarns-cotton-dk-476,paintbox-yarns-cotton-dk,Paintbox Yarns,Cotton DK,DK,476,Maroon Red,#8B0327,28.649,51.561,20.61,Red
+paintbox-yarns-cotton-dk-485,paintbox-yarns-cotton-dk,Paintbox Yarns,Cotton DK,DK,485,Pastel Green,#B0C6A3,77.437,-13.893,15.078,Green & Sage
+paintbox-yarns-simply-aran-200,paintbox-yarns-simply-aran,Paintbox Yarns,Simply Aran,Aran,200,Paper White,#EBEBEC,93.073,0.178,-0.483,White & Cream
+paintbox-yarns-simply-aran-207,paintbox-yarns-simply-aran,Paintbox Yarns,Simply Aran,Aran,207,Vanilla Cream,#EBD8C0,87.281,2.739,14.209,White & Cream
+paintbox-yarns-simply-aran-219,paintbox-yarns-simply-aran,Paintbox Yarns,Simply Aran,Aran,219,Blood Orange,#FD7317,64.332,48.561,68.065,Orange & Terracotta
+paintbox-yarns-simply-aran-226,paintbox-yarns-simply-aran,Paintbox Yarns,Simply Aran,Aran,226,Slate Green,#6C9487,58.147,-16.63,2.432,Teal & Aqua
+paintbox-yarns-simply-aran-234,paintbox-yarns-simply-aran,Paintbox Yarns,Simply Aran,Aran,234,Kingfisher Blue,#0C85CB,53.127,-4.003,-44.378,Blue
+paintbox-yarns-simply-aran-243,paintbox-yarns-simply-aran,Paintbox Yarns,Simply Aran,Aran,243,Raspberry Pink,#9A1B5D,34.895,54.936,-5.84,Pink & Rose
+paintbox-yarns-simply-aran-253,paintbox-yarns-simply-aran,Paintbox Yarns,Simply Aran,Aran,253,Blush Pink,#EFA9A6,75.751,25.351,11.873,Pink & Rose
+paintbox-yarns-simply-aran-67,paintbox-yarns-simply-aran,Paintbox Yarns,Simply Aran,Aran,67,Pine Green,#92A49E,65.85,-7.521,0.963,Grey & Black
+paintbox-yarns-simply-aran-75,paintbox-yarns-simply-aran,Paintbox Yarns,Simply Aran,Aran,75,Taupe,#C0B4AD,74.104,3.046,5.096,Neutral
+paintbox-yarns-simply-aran-285,paintbox-yarns-simply-aran,Paintbox Yarns,Simply Aran,Aran,285,Pastel Green,#CDD598,83.356,-12.515,29.328,Yellow & Gold
+red-heart-super-saver-0311,red-heart-super-saver,Red Heart,Super Saver,Worsted,0311,White,#E8E8E8,91.996,0,0,White & Cream
+red-heart-super-saver-0624,red-heart-super-saver,Red Heart,Super Saver,Worsted,0624,Tea Leaf,#7A9765,59.168,-19.628,23.119,Green & Sage
+red-heart-super-saver-3933,red-heart-super-saver,Red Heart,Super Saver,Worsted,3933,Dove,#99999D,63.334,0.779,-2.092,Grey & Black
+red-heart-super-saver-0631,red-heart-super-saver,Red Heart,Super Saver,Worsted,0631,Light Sage,#637D6C,49.98,-13.089,6.199,Green & Sage
+red-heart-super-saver-0319,red-heart-super-saver,Red Heart,Super Saver,Worsted,0319,Cherry Red,#87192B,29.468,46.016,18.804,Red
+red-heart-super-saver-0256,red-heart-super-saver,Red Heart,Super Saver,Worsted,0256,Carrot,#DC6044,56.091,46.772,39.592,Red
+red-heart-super-saver-0373,red-heart-super-saver,Red Heart,Super Saver,Worsted,0373,Petal Pink,#F7C6CB,84.213,18.137,4.137,Pink & Rose
+red-heart-super-saver-0505,red-heart-super-saver,Red Heart,Super Saver,Worsted,0505,Aruba Sea,#91D5C6,80.562,-24.62,0.589,Teal & Aqua
+red-heart-super-saver-0776,red-heart-super-saver,Red Heart,Super Saver,Worsted,0776,Dark Orchid,#552556,23.427,30.103,-19.909,Purple & Lavender
+red-heart-super-saver-5851,red-heart-super-saver,Red Heart,Super Saver,Worsted,5851,Denim,#393E5F,27.133,7.182,-20.248,Blue
+caron-simply-soft-h970039701,caron-simply-soft,Caron,Simply Soft,Worsted,H970039701,White,#E7EAF1,92.657,0.275,-3.733,White & Cream
+caron-simply-soft-h970039780,caron-simply-soft,Caron,Simply Soft,Worsted,H970039780,Robin's Egg,#B2E3E8,87.108,-14.585,-7.603,Teal & Aqua
+caron-simply-soft-h970039702,caron-simply-soft,Caron,Simply Soft,Worsted,H970039702,Off White,#ECE9DB,92.232,-1.388,7.156,White & Cream
+caron-simply-soft-h970039721,caron-simply-soft,Caron,Simply Soft,Worsted,H970039721,Victorian Rose,#DDADAD,75,17.496,6.728,Pink & Rose
+caron-simply-soft-h970039763,caron-simply-soft,Caron,Simply Soft,Worsted,H970039763,Harvest Red,#BF0C15,40.242,63.433,46.364,Red
+caron-simply-soft-h970039810,caron-simply-soft,Caron,Simply Soft,Worsted,H970039810,Pastel Blackberry,#C893B3,66.827,25,-8.808,Pink & Rose
+caron-simply-soft-h970039761,caron-simply-soft,Caron,Simply Soft,Worsted,H970039761,Plum Perfect,#3D1F33,16.559,17.884,-6.841,Pink & Rose
+caron-simply-soft-h970039765,caron-simply-soft,Caron,Simply Soft,Worsted,H970039765,Pumpkin,#DF5228,53.9,53.069,51.633,Red
+caron-simply-soft-h970039771,caron-simply-soft,Caron,Simply Soft,Worsted,H970039771,Chartreuse,#C5D25A,81.128,-20.706,56.734,Yellow & Gold
+caron-simply-soft-h970039707,caron-simply-soft,Caron,Simply Soft,Worsted,H970039707,Dark Sage,#31472D,27.706,-14.567,12.973,Green & Sage
+caron-one-pound-29401010508,caron-one-pound,Caron,One Pound,Worsted,29401010508,Sky Blue,#BEDAF0,85.695,-4.638,-13.849,Blue
+caron-one-pound-29400202002,caron-one-pound,Caron,One Pound,Worsted,29400202002,Pink,#E8DCE2,88.844,5.138,-1.466,White & Cream
+caron-one-pound-29401010504,caron-one-pound,Caron,One Pound,Worsted,29401010504,Peach,#FFCDAF,86.017,13.541,21.644,Neutral
+caron-one-pound-29401010546,caron-one-pound,Caron,One Pound,Worsted,29401010546,Midnight Blue,#152142,13.474,7.119,-22.542,Blue
+caron-one-pound-29401010530,caron-one-pound,Caron,One Pound,Worsted,29401010530,Royalty,#2945A4,32.716,24.005,-54.343,Blue
+caron-one-pound-29401010589,caron-one-pound,Caron,One Pound,Worsted,29401010589,Cream,#EFE6C5,91.224,-2.256,17.195,White & Cream
+caron-one-pound-29401010652,caron-one-pound,Caron,One Pound,Worsted,29401010652,Truffle,#B0938A,63.288,9.399,8.814,Orange & Terracotta
+caron-one-pound-29401010619,caron-one-pound,Caron,One Pound,Worsted,29401010619,Purple,#9E4174,41.708,44.347,-10.04,Pink & Rose
+caron-one-pound-29401010647,caron-one-pound,Caron,One Pound,Worsted,29401010647,Deep Sea Teal,#2A4D56,30.572,-9.867,-9.25,Teal & Aqua
+caron-one-pound-29401515017,caron-one-pound,Caron,One Pound,Worsted,29401515017,Robin's Egg,#93DBDC,82.93,-22.047,-7.633,Teal & Aqua
+bernat-blanket-16111011086,bernat-blanket,Bernat,Blanket,Super Bulky,16111011086,Khaki Green,#7F8659,54.327,-10.365,23.418,Yellow & Gold
+bernat-blanket-16111010044,bernat-blanket,Bernat,Blanket,Super Bulky,16111010044,Dark Gray,#7F7679,50.511,4.027,-0.4,Grey & Black
+bernat-blanket-16111010986,bernat-blanket,Bernat,Blanket,Super Bulky,16111010986,Birch,#ECE3D8,90.656,1.189,6.453,White & Cream
+bernat-blanket-16111010910,bernat-blanket,Bernat,Blanket,Super Bulky,16111010910,Frosted Blue,#9BA3AA,66.569,-1.423,-4.6,Grey & Black
+bernat-blanket-16111010832,bernat-blanket,Bernat,Blanket,Super Bulky,16111010832,Aubergine,#685C74,40.99,9.89,-11.791,Purple & Lavender
+bernat-blanket-16111010802,bernat-blanket,Bernat,Blanket,Super Bulky,16111010802,Malachite,#28645F,38.535,-20.636,-3.008,Teal & Aqua
+bernat-blanket-16111010521,bernat-blanket,Bernat,Blanket,Super Bulky,16111010521,Harvest,#5E3E1D,29.195,10.3,25.523,Brown & Tan
+bernat-blanket-16111010900,bernat-blanket,Bernat,Blanket,Super Bulky,16111010900,Gray Blue,#8898AB,62.194,-1.484,-11.824,Blue
+bernat-blanket-16111010959,bernat-blanket,Bernat,Blanket,Super Bulky,16111010959,Grey Storm,#B1ACB1,70.889,2.71,-1.926,Grey & Black
+bernat-blanket-16111011093,bernat-blanket,Bernat,Blanket,Super Bulky,16111011093,Brownie,#70534A,38.068,10.696,9.974,Brown & Tan
+lion-brand-heartland-109l,lion-brand-heartland,Lion Brand,Heartland,Worsted,109L,Olympic,#43639F,42.184,7.038,-36.088,Blue
+lion-brand-heartland-123v,lion-brand-heartland,Lion Brand,Heartland,Worsted,123V,Great Sand Dunes,#D5B596,75.698,6.946,20.09,Neutral
+lion-brand-heartland-149r,lion-brand-heartland,Lion Brand,Heartland,Worsted,149R,Great Smoky Mountains,#5F6163,41.03,-0.355,-1.41,Grey & Black
+lion-brand-heartland-178m,lion-brand-heartland,Lion Brand,Heartland,Worsted,178M,Pinnacles,#10AFB3,64.98,-34.447,-12.55,Teal & Aqua
+lion-brand-heartland-133ab,lion-brand-heartland,Lion Brand,Heartland,Worsted,133AB,Arches,#C86433,53.639,36.35,44.895,Orange & Terracotta
+lion-brand-heartland-140q,lion-brand-heartland,Lion Brand,Heartland,Worsted,140Q,Capitol Reef,#D3B0B5,74.974,13.45,2.197,Pink & Rose
+lion-brand-heartland-124q,lion-brand-heartland,Lion Brand,Heartland,Worsted,124Q,Big Bend,#784E34,37.281,14.668,22.54,Brown & Tan
+lion-brand-heartland-173j,lion-brand-heartland,Lion Brand,Heartland,Worsted,173J,Everglades,#9FA657,66.006,-14.353,39.794,Yellow & Gold
+lion-brand-heartland-154j,lion-brand-heartland,Lion Brand,Heartland,Worsted,154J,Petrified Forest,#647B73,49.632,-10.126,1.595,Teal & Aqua
+lion-brand-heartland-175h,lion-brand-heartland,Lion Brand,Heartland,Worsted,175H,Haleakala,#99A457,64.972,-15.798,38.427,Yellow & Gold
+lion-brand-pound-of-love-134a,lion-brand-pound-of-love,Lion Brand,Pound of Love,Worsted,134A,Terracotta,#B66D68,53.904,28.426,15.243,Pink & Rose
+lion-brand-pound-of-love-108n,lion-brand-pound-of-love,Lion Brand,Pound of Love,Worsted,108N,Aquamarine,#118094,49.123,-21.163,-18.903,Teal & Aqua
+lion-brand-pound-of-love-131k,lion-brand-pound-of-love,Lion Brand,Pound of Love,Worsted,131K,Hunter Green,#043131,17.663,-14.277,-4.235,Teal & Aqua
+lion-brand-pound-of-love-151n,lion-brand-pound-of-love,Lion Brand,Pound of Love,Worsted,151N,Elephant Grey,#C7CAC9,81.071,-1.213,0.137,Grey & Black
+lion-brand-pound-of-love-158m,lion-brand-pound-of-love,Lion Brand,Pound of Love,Worsted,158M,Honey Bee,#FFE0A2,90.406,2.196,34.314,Orange & Terracotta
+lion-brand-pound-of-love-178x,lion-brand-pound-of-love,Lion Brand,Pound of Love,Worsted,178X,Maize,#B28E13,60.658,2.874,61.992,Yellow & Gold
+lion-brand-pound-of-love-127p,lion-brand-pound-of-love,Lion Brand,Pound of Love,Worsted,127P,Cinnabar,#653835,29.038,19.603,10.582,Brown & Tan
+lion-brand-pound-of-love-173ab,lion-brand-pound-of-love,Lion Brand,Pound of Love,Worsted,173AB,Waterfall,#4FA39C,61.874,-27.186,-4.172,Teal & Aqua
+lion-brand-pound-of-love-186e,lion-brand-pound-of-love,Lion Brand,Pound of Love,Worsted,186E,Cerise,#CA3C6F,48.184,59.349,3.42,Pink & Rose
+lion-brand-pound-of-love-162d,lion-brand-pound-of-love,Lion Brand,Pound of Love,Worsted,162D,Sleet,#B3BABA,74.98,-2.427,-0.845,Grey & Black
+lion-brand-24-7-cotton-103x,lion-brand-24-7-cotton,Lion Brand,24/7 Cotton,Worsted,103X,Pink Lemonade,#F5D6D7,88.167,10.911,3.475,Pink & Rose
+lion-brand-24-7-cotton-108g,lion-brand-24-7-cotton,Lion Brand,24/7 Cotton,Worsted,108G,Denim,#4D5469,35.865,2.469,-13.002,Blue
+lion-brand-24-7-cotton-143d,lion-brand-24-7-cotton,Lion Brand,24/7 Cotton,Worsted,143D,Lilac,#6A3C50,31.522,23.126,-3.342,Pink & Rose
+lion-brand-24-7-cotton-178c,lion-brand-24-7-cotton,Lion Brand,24/7 Cotton,Worsted,178C,Jade,#28706B,42.914,-23.356,-3.842,Teal & Aqua
+lion-brand-24-7-cotton-151x,lion-brand-24-7-cotton,Lion Brand,24/7 Cotton,Worsted,151X,Cool Grey,#BDD9E3,84.991,-7.197,-8.026,Teal & Aqua
+lion-brand-24-7-cotton-141s,lion-brand-24-7-cotton,Lion Brand,24/7 Cotton,Worsted,141S,Vintage Lilac,#A08B93,59.93,9.305,-1.339,Pink & Rose
+lion-brand-24-7-cotton-114aa,lion-brand-24-7-cotton,Lion Brand,24/7 Cotton,Worsted,114AA,Cherry Pop,#BF303C,43.537,56.576,28.035,Red
+lion-brand-24-7-cotton-200dl,lion-brand-24-7-cotton,Lion Brand,24/7 Cotton,Worsted,200DL,Toffee,#C3A480,69.265,6.167,22.939,Orange & Terracotta
+lion-brand-24-7-cotton-208br,lion-brand-24-7-cotton,Lion Brand,24/7 Cotton,Worsted,208BR,Pickles,#ABC989,77.422,-21.253,28.767,Green & Sage
+lion-brand-24-7-cotton-216al,lion-brand-24-7-cotton,Lion Brand,24/7 Cotton,Worsted,216AL,Dewdrop,#97B7AD,71.868,-12.88,1.475,Teal & Aqua
+lion-brand-basic-stitch-098c,lion-brand-basic-stitch,Lion Brand,Basic Stitch Anti-Pilling,Worsted,098C,Ecru,#F0ECDD,93.336,-1.206,7.744,White & Cream
+lion-brand-basic-stitch-111r,lion-brand-basic-stitch,Lion Brand,Basic Stitch Anti-Pilling,Worsted,111R,Royal Blue,#153772,24.019,11.177,-37.544,Blue
+lion-brand-basic-stitch-147b,lion-brand-basic-stitch,Lion Brand,Basic Stitch Anti-Pilling,Worsted,147B,Purple,#301D4B,15.566,20.679,-25.274,Purple & Lavender
+lion-brand-basic-stitch-201cp,lion-brand-basic-stitch,Lion Brand,Basic Stitch Anti-Pilling,Worsted,201CP,Precious Stone,#A99A79,64.102,0.267,19.362,Neutral
+lion-brand-basic-stitch-207bd,lion-brand-basic-stitch,Lion Brand,Basic Stitch Anti-Pilling,Worsted,207BD,Robinwood,#766245,42.789,3.641,19.517,Brown & Tan
+lion-brand-basic-stitch-122t,lion-brand-basic-stitch,Lion Brand,Basic Stitch Anti-Pilling,Worsted,122T,Hazelnut,#B79F74,66.616,2.551,25.717,Orange & Terracotta
+lion-brand-basic-stitch-129b,lion-brand-basic-stitch,Lion Brand,Basic Stitch Anti-Pilling,Worsted,129B,Cocoa,#442D20,20.867,8.744,12.642,Brown & Tan
+lion-brand-basic-stitch-302ae,lion-brand-basic-stitch,Lion Brand,Basic Stitch Anti-Pilling,Worsted,302AE,Iron Grey,#293238,20.196,-2.172,-5.068,Grey & Black
+lion-brand-basic-stitch-173a,lion-brand-basic-stitch,Lion Brand,Basic Stitch Anti-Pilling,Worsted,173A,Sage,#9CBCA7,73.431,-14.993,7.049,Green & Sage
+lion-brand-basic-stitch-118e,lion-brand-basic-stitch,Lion Brand,Basic Stitch Anti-Pilling,Worsted,118E,Sienna,#B08962,59.893,9.697,26.583,Orange & Terracotta
+hobbii-friends-cotton-8-4-01,hobbii-friends-cotton-8-4,Hobbii,Friends Cotton 8/4,Fingering,01,White,#EBECF6,93.584,1.483,-4.938,White & Cream
+hobbii-friends-cotton-8-4-16,hobbii-friends-cotton-8-4,Hobbii,Friends Cotton 8/4,Fingering,16,Whisky,#E05723,54.855,51.105,54.726,Orange & Terracotta
+hobbii-friends-cotton-8-4-33,hobbii-friends-cotton-8-4,Hobbii,Friends Cotton 8/4,Fingering,33,Peach,#FC8A4A,69.02,38.432,52.271,Orange & Terracotta
+hobbii-friends-cotton-8-4-47,hobbii-friends-cotton-8-4,Hobbii,Friends Cotton 8/4,Fingering,47,Pink,#D5135A,46.116,70.873,13.723,Pink & Rose
+hobbii-friends-cotton-8-4-60,hobbii-friends-cotton-8-4,Hobbii,Friends Cotton 8/4,Fingering,60,Black Cherry,#5D3744,28.054,18.935,-0.825,Pink & Rose
+hobbii-friends-cotton-8-4-74,hobbii-friends-cotton-8-4,Hobbii,Friends Cotton 8/4,Fingering,74,Dark Violet,#5F4683,34.907,24.275,-30.506,Purple & Lavender
+hobbii-friends-cotton-8-4-87,hobbii-friends-cotton-8-4,Hobbii,Friends Cotton 8/4,Fingering,87,Midnight Blue,#121A2B,9.334,2.325,-12.633,Blue
+hobbii-friends-cotton-8-4-100,hobbii-friends-cotton-8-4,Hobbii,Friends Cotton 8/4,Fingering,100,Pastel Green,#B7EDCD,89.412,-23.479,9.936,Green & Sage
+hobbii-friends-cotton-8-4-116,hobbii-friends-cotton-8-4,Hobbii,Friends Cotton 8/4,Fingering,116,Hunter Green,#2B4029,24.766,-13.766,11.5,Green & Sage
+hobbii-friends-cotton-8-4-129,hobbii-friends-cotton-8-4,Hobbii,Friends Cotton 8/4,Fingering,129,Waterfall,#D6E8EF,90.889,-4.59,-5.43,White & Cream
+hobbii-friends-cotton-8-8-01,hobbii-friends-cotton-8-8,Hobbii,Friends Cotton 8/8,DK,01,White,#E8EBF5,93.086,0.831,-5.175,White & Cream
+hobbii-friends-cotton-8-8-20,hobbii-friends-cotton-8-8,Hobbii,Friends Cotton 8/8,DK,20,Americano,#3A2620,17.415,8.511,7.768,Brown & Tan
+hobbii-friends-cotton-8-8-42,hobbii-friends-cotton-8-8,Hobbii,Friends Cotton 8/8,DK,42,Cranberry,#800514,26.01,47.526,29.192,Red
+hobbii-friends-cotton-8-8-61,hobbii-friends-cotton-8-8,Hobbii,Friends Cotton 8/8,DK,61,Thistle,#B15589,49.072,43.66,-11.417,Pink & Rose
+hobbii-friends-cotton-8-8-84,hobbii-friends-cotton-8-8,Hobbii,Friends Cotton 8/8,DK,84,French Blue,#396D9C,44.527,-2.261,-30.654,Blue
+hobbii-friends-cotton-8-8-98,hobbii-friends-cotton-8-8,Hobbii,Friends Cotton 8/8,DK,98,Eucalyptus,#2B6F58,42.133,-27.494,6.478,Teal & Aqua
+hobbii-friends-cotton-8-8-117,hobbii-friends-cotton-8-8,Hobbii,Friends Cotton 8/8,DK,117,Light Gray,#D8D7D3,85.958,-0.374,2.089,White & Cream
+hobbii-friends-cotton-8-8-13,hobbii-friends-cotton-8-8,Hobbii,Friends Cotton 8/8,DK,13,Ochre,#B0752B,54.164,16.658,48.153,Orange & Terracotta
+hobbii-friends-cotton-8-8-77,hobbii-friends-cotton-8-8,Hobbii,Friends Cotton 8/8,DK,77,Arctic Blue,#84B3D8,70.941,-6.317,-23.595,Blue
+hobbii-friends-cotton-8-8-82,hobbii-friends-cotton-8-8,Hobbii,Friends Cotton 8/8,DK,82,Prussian Blue,#40667F,41.413,-6.079,-18.106,Blue
+hobbii-rainbow-cotton-8-8-001,hobbii-rainbow-cotton-8-8,Hobbii,Rainbow Cotton 8/8,DK,001,White,#F5F4F1,96.189,-0.192,1.558,White & Cream
+hobbii-rainbow-cotton-8-8-003,hobbii-rainbow-cotton-8-8,Hobbii,Rainbow Cotton 8/8,DK,003,Nude,#F7E6D7,92.254,3.338,9.384,White & Cream
+hobbii-rainbow-cotton-8-8-010,hobbii-rainbow-cotton-8-8,Hobbii,Rainbow Cotton 8/8,DK,010,Anthracite Grey,#5F5F67,40.568,1.736,-4.543,Grey & Black
+hobbii-rainbow-cotton-8-8-020,hobbii-rainbow-cotton-8-8,Hobbii,Rainbow Cotton 8/8,DK,020,Petrol Green,#619E8B,60.656,-24.281,3.72,Teal & Aqua
+hobbii-rainbow-cotton-8-8-029,hobbii-rainbow-cotton-8-8,Hobbii,Rainbow Cotton 8/8,DK,029,Jeans Blue,#627A92,50.204,-2.642,-15.81,Blue
+hobbii-rainbow-cotton-8-8-039,hobbii-rainbow-cotton-8-8,Hobbii,Rainbow Cotton 8/8,DK,039,Purple,#9F62AE,50.878,37.573,-30.685,Purple & Lavender
+hobbii-rainbow-cotton-8-8-053,hobbii-rainbow-cotton-8-8,Hobbii,Rainbow Cotton 8/8,DK,053,Pastel Yellow,#F9ECB4,93.201,-3.98,28.802,Neutral
+hobbii-rainbow-cotton-8-8-066,hobbii-rainbow-cotton-8-8,Hobbii,Rainbow Cotton 8/8,DK,066,Burnt Orange,#F67550,64.08,46.877,43.461,Red
+hobbii-rainbow-cotton-8-8-087,hobbii-rainbow-cotton-8-8,Hobbii,Rainbow Cotton 8/8,DK,087,Petunia Pink,#E43277,51.964,70.379,4.617,Pink & Rose
+hobbii-rainbow-cotton-8-8-100,hobbii-rainbow-cotton-8-8,Hobbii,Rainbow Cotton 8/8,DK,100,Deep Jungle Green,#30564D,33.604,-15.995,1,Teal & Aqua
+hobbii-amigo-a01,hobbii-amigo,Hobbii,Amigo,DK,A01,White,#FCFBFC,98.717,0.505,-0.361,White & Cream
+hobbii-amigo-a08,hobbii-amigo,Hobbii,Amigo,DK,A08,Light Gray Melange,#CACBCD,81.662,0.025,-1.114,Grey & Black
+hobbii-amigo-a14,hobbii-amigo,Hobbii,Amigo,DK,A14,Dove Blue,#9097A5,62.32,0.399,-8.186,Grey & Black
+hobbii-amigo-a21,hobbii-amigo,Hobbii,Amigo,DK,A21,Light Turquoise,#52EAF4,85.587,-36.347,-16.588,Teal & Aqua
+hobbii-amigo-a27,hobbii-amigo,Hobbii,Amigo,DK,A27,Dusty Green,#A1BDAA,74.109,-13.24,6.435,Green & Sage
+hobbii-amigo-a34,hobbii-amigo,Hobbii,Amigo,DK,A34,Neon Yellow,#EAFC95,95.699,-21.139,47.28,Yellow & Gold
+hobbii-amigo-a40,hobbii-amigo,Hobbii,Amigo,DK,A40,Rust,#E26C47,59.3,43.344,41.921,Orange & Terracotta
+hobbii-amigo-a47,hobbii-amigo,Hobbii,Amigo,DK,A47,Delicate Rose,#FFECEE,94.918,6.754,1.355,White & Cream
+hobbii-amigo-a54,hobbii-amigo,Hobbii,Amigo,DK,A54,Pink,#FB528F,60.367,68.345,3.027,Pink & Rose
+hobbii-amigo-a61,hobbii-amigo,Hobbii,Amigo,DK,A61,Dark Purple,#341C62,17.656,29.362,-37.358,Purple & Lavender
+scheepjes-catona-074,scheepjes-catona,Scheepjes,Catona,Fingering,074,Mercury,#A39FA0,65.843,1.631,-0.007,Grey & Black
+scheepjes-catona-091,scheepjes-catona,Scheepjes,Catona,Fingering,091,Bright Teal,#098DA1,53.685,-23.899,-19.481,Teal & Aqua
+scheepjes-catona-107,scheepjes-catona,Scheepjes,Catona,Fingering,107,Fresh Lime,#ADD686,81.125,-27.271,35.212,Green & Sage
+scheepjes-catona-157,scheepjes-catona,Scheepjes,Catona,Fingering,157,Root Beer,#4B2919,20.644,14.07,17.186,Brown & Tan
+scheepjes-catona-241,scheepjes-catona,Scheepjes,Catona,Fingering,241,Parrot Green,#307C5D,46.755,-31.335,10.066,Green & Sage
+scheepjes-catona-263,scheepjes-catona,Scheepjes,Catona,Fingering,263,Petal Peach,#CBAF9F,73.455,7.596,11.941,Neutral
+scheepjes-catona-394,scheepjes-catona,Scheepjes,Catona,Fingering,394,Shadow Purple,#321820,12.194,14.239,0.21,Pink & Rose
+scheepjes-catona-413,scheepjes-catona,Scheepjes,Catona,Fingering,413,Cherry,#9E2A46,36.686,49.186,11.655,Red
+scheepjes-catona-515,scheepjes-catona,Scheepjes,Catona,Fingering,515,Emerald,#448451,49.888,-32.335,21.359,Green & Sage
+scheepjes-catona-604,scheepjes-catona,Scheepjes,Catona,Fingering,604,Neon Pink,#D2366D,48.82,63.516,5.741,Pink & Rose
+scheepjes-colour-crafter-1001,scheepjes-colour-crafter,Scheepjes,Colour Crafter,DK,1001,Weert,#E7E8E2,91.771,-1.394,2.795,White & Cream
+scheepjes-colour-crafter-1023,scheepjes-colour-crafter,Scheepjes,Colour Crafter,DK,1023,Tiel,#903243,35.237,41.031,11.176,Red
+scheepjes-colour-crafter-1064,scheepjes-colour-crafter,Scheepjes,Colour Crafter,DK,1064,Veenendaal,#7F6E60,47.635,4.294,10.272,Brown & Tan
+scheepjes-colour-crafter-1116,scheepjes-colour-crafter,Scheepjes,Colour Crafter,DK,1116,Emmen,#0E5132,29.931,-28.541,12.594,Green & Sage
+scheepjes-colour-crafter-1246,scheepjes-colour-crafter,Scheepjes,Colour Crafter,DK,1246,Maastricht,#960713,31.079,53.178,36.249,Red
+scheepjes-colour-crafter-1422,scheepjes-colour-crafter,Scheepjes,Colour Crafter,DK,1422,Eelde,#63BEB6,71.456,-29.133,-4.366,Teal & Aqua
+scheepjes-colour-crafter-1723,scheepjes-colour-crafter,Scheepjes,Colour Crafter,DK,1723,Vlissingen,#BB402B,44.814,48.385,39.108,Red
+scheepjes-colour-crafter-1828,scheepjes-colour-crafter,Scheepjes,Colour Crafter,DK,1828,Zutphen,#763251,31.179,33.449,-4.301,Pink & Rose
+scheepjes-colour-crafter-2009,scheepjes-colour-crafter,Scheepjes,Colour Crafter,DK,2009,Kortrijk,#862C5D,33.267,43.316,-8.663,Pink & Rose
+scheepjes-colour-crafter-2019,scheepjes-colour-crafter,Scheepjes,Colour Crafter,DK,2019,Sint Niklaas,#9FA09B,65.654,-1.304,2.475,Grey & Black
+drops-paris-01,drops-paris,DROPS,Paris,Aran,01,Apricot,#DF6E5E,59.573,42.695,29.541,Red
+drops-paris-10,drops-paris,DROPS,Paris,Aran,10,Dark Turquoise,#1399C1,58.759,-18.623,-29.889,Teal & Aqua
+drops-paris-13,drops-paris,DROPS,Paris,Aran,13,Orange,#EE5E0F,58.248,52.63,64.781,Orange & Terracotta
+drops-paris-21,drops-paris,DROPS,Paris,Aran,21,Mint Green,#B2CAB8,79.137,-11.54,6.258,Green & Sage
+drops-paris-28,drops-paris,DROPS,Paris,Aran,28,Navy Blue,#191E2B,11.342,1.753,-9.469,Blue
+drops-paris-37,drops-paris,DROPS,Paris,Aran,37,Bordeaux,#5D1025,19.358,35.363,7.917,Pink & Rose
+drops-paris-57,drops-paris,DROPS,Paris,Aran,57,Baby Pink,#D6BFC2,79.302,8.629,1.467,Pink & Rose
+drops-paris-65,drops-paris,DROPS,Paris,Aran,65,Rust,#89553F,41.494,19.121,21.813,Brown & Tan
+drops-paris-72,drops-paris,DROPS,Paris,Aran,72,Parrot Green,#4AA367,60.452,-40.458,23.308,Green & Sage
+drops-paris-79,drops-paris,DROPS,Paris,Aran,79,Lemon Sorbet,#D0C699,79.67,-3.547,23.863,Neutral
+drops-karisma-01,drops-karisma,DROPS,Karisma,DK,01,Off White,#F1E7CC,91.78,-0.998,14.367,White & Cream
+drops-karisma-16,drops-karisma,DROPS,Karisma,DK,16,Dark Grey Mix,#3A3B35,24.591,-1.749,3.574,Grey & Black
+drops-karisma-30,drops-karisma,DROPS,Karisma,DK,30,Light Denim Blue,#546A88,44.19,-0.164,-19.158,Blue
+drops-karisma-45,drops-karisma,DROPS,Karisma,DK,45,Light Olive,#6C6B31,44.126,-8.354,32.232,Brown & Tan
+drops-karisma-54,drops-karisma,DROPS,Karisma,DK,54,Beige Brown Mix,#4D453A,29.762,1.308,7.889,Grey & Black
+drops-karisma-65,drops-karisma,DROPS,Karisma,DK,65,Denim Blue,#50596E,37.799,1.721,-13.142,Blue
+drops-karisma-74,drops-karisma,DROPS,Karisma,DK,74,Lavender,#725D73,42.222,12.773,-9.224,Purple & Lavender
+drops-karisma-84,drops-karisma,DROPS,Karisma,DK,84,Desert Rose,#D2A596,71.43,14.395,14.112,Orange & Terracotta
+drops-karisma-89,drops-karisma,DROPS,Karisma,DK,89,Morning Mist,#A7B9C2,74.067,-4.32,-6.649,Grey & Black
+drops-karisma-95,drops-karisma,DROPS,Karisma,DK,95,Sand,#887E74,53.403,1.995,6.812,Grey & Black
+cascade-220-superwash-204,cascade-220-superwash,Cascade Yarns,220 Superwash,Worsted,204,Smoke Blue,#618B96,55.285,-11.537,-10.469,Teal & Aqua
+cascade-220-superwash-288,cascade-220-superwash,Cascade Yarns,220 Superwash,Worsted,288,Green Spruce,#AEEFA9,88.73,-33.556,27.503,Green & Sage
+cascade-220-superwash-350,cascade-220-superwash,Cascade Yarns,220 Superwash,Worsted,350,Seagrass,#738A5B,54.634,-17.076,22.542,Green & Sage
+cascade-220-superwash-373,cascade-220-superwash,Cascade Yarns,220 Superwash,Worsted,373,Indigo Frost Heather,#BABECF,77.143,1.94,-8.995,Blue
+cascade-220-superwash-415,cascade-220-superwash,Cascade Yarns,220 Superwash,Worsted,415,Clover Heather,#AA4A90,46.257,47.948,-19.99,Pink & Rose
+cascade-220-superwash-819,cascade-220-superwash,Cascade Yarns,220 Superwash,Worsted,819,Chocolate,#32261F,16.322,4.371,6.794,Grey & Black
+cascade-220-superwash-854,cascade-220-superwash,Cascade Yarns,220 Superwash,Worsted,854,Navy,#151A21,9.058,-0.187,-5.609,Grey & Black
+cascade-220-superwash-886,cascade-220-superwash,Cascade Yarns,220 Superwash,Worsted,886,Citron,#9DA923,66.264,-20.329,61.798,Yellow & Gold
+cascade-220-superwash-1918,cascade-220-superwash,Cascade Yarns,220 Superwash,Worsted,1918,Shire,#384437,27.438,-7.87,6.281,Green & Sage
+cascade-220-superwash-1975,cascade-220-superwash,Cascade Yarns,220 Superwash,Worsted,1975,Provence,#6C281E,26.158,29.629,21.96,Red
+yarnart-jeans-01,yarnart-jeans,YarnArt,Jeans,DK,01,White,#F4F1F6,95.496,1.883,-2.05,White & Cream
+yarnart-jeans-16,yarnart-jeans,YarnArt,Jeans,DK,16,Cornflower Blue,#4F8AD3,56.625,3.285,-43.26,Blue
+yarnart-jeans-28,yarnart-jeans,YarnArt,Jeans,DK,28,Anthracite Grey,#525466,36.164,3.454,-10.637,Grey & Black
+yarnart-jeans-46,yarnart-jeans,YarnArt,Jeans,DK,46,Dove Grey,#B0ADC1,71.533,4.962,-9.795,Grey & Black
+yarnart-jeans-53,yarnart-jeans,YarnArt,Jeans,DK,53,Jet Black,#292733,16.313,4.018,-7.457,Grey & Black
+yarnart-jeans-62,yarnart-jeans,YarnArt,Jeans,DK,62,Snow White,#E7E2EF,90.603,4.032,-5.713,White & Cream
+yarnart-jeans-70,yarnart-jeans,YarnArt,Jeans,DK,70,Mahogany Brown,#955C54,45.2,22.392,14.443,Brown & Tan
+yarnart-jeans-77,yarnart-jeans,YarnArt,Jeans,DK,77,Tangerine,#FD7E16,66.419,43.245,69.781,Orange & Terracotta
+yarnart-jeans-84,yarnart-jeans,YarnArt,Jeans,DK,84,Golden Ochre,#F3B859,78.497,11.624,55.36,Yellow & Gold
+yarnart-jeans-92,yarnart-jeans,YarnArt,Jeans,DK,92,Deep Pine Teal,#2E5D5A,36.266,-16.848,-3.241,Teal & Aqua
+knit-picks-brava-worsted-28409,knit-picks-brava-worsted,Knit Picks,Brava Worsted,Worsted,28409,Alfalfa,#C4E48F,86.606,-24.436,38.078,Green & Sage
+knit-picks-brava-worsted-28414,knit-picks-brava-worsted,Knit Picks,Brava Worsted,Worsted,28414,Blush,#FAD0D8,87.191,15.963,1.582,Pink & Rose
+knit-picks-brava-worsted-28420,knit-picks-brava-worsted,Knit Picks,Brava Worsted,Worsted,28420,Cobblestone Heather,#484A4C,31.34,-0.368,-1.476,Grey & Black
+knit-picks-brava-worsted-28425,knit-picks-brava-worsted,Knit Picks,Brava Worsted,Worsted,28425,Currant,#3C0F18,11.747,22.883,5.784,Red
+knit-picks-brava-worsted-28431,knit-picks-brava-worsted,Knit Picks,Brava Worsted,Worsted,28431,Fairy Tale,#540538,16.89,38.096,-9.487,Pink & Rose
+knit-picks-brava-worsted-28436,knit-picks-brava-worsted,Knit Picks,Brava Worsted,Worsted,28436,Lady Slipper,#A859A2,49.593,42.853,-25.567,Purple & Lavender
+knit-picks-brava-worsted-28443,knit-picks-brava-worsted,Knit Picks,Brava Worsted,Worsted,28443,Peapod,#537A2C,46.895,-27.575,37.395,Green & Sage
+knit-picks-brava-worsted-28448,knit-picks-brava-worsted,Knit Picks,Brava Worsted,Worsted,28448,Seraphim,#968187,56.022,9.066,-0.269,Pink & Rose
+knit-picks-brava-worsted-28454,knit-picks-brava-worsted,Knit Picks,Brava Worsted,Worsted,28454,Tranquil,#6ECCB8,76.044,-32.742,1.322,Teal & Aqua
+knit-picks-brava-worsted-29491,knit-picks-brava-worsted,Knit Picks,Brava Worsted,Worsted,29491,Carob,#33251C,16.059,5.093,8.553,Brown & Tan
