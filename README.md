@@ -1,8 +1,8 @@
 # Yarn Physical Specifications & D65 CIELAB Color Calibration Reference
 
-Clean-room, zero-GPL-contamination reference data covering **25 benchmark yarn lines across 12 brands** (skein weights, yardage/meterage, CYC weight categories, fiber blends, and hook sizes) plus **250 representative calibrated reference swatches (10 evenly spaced shades per line from our 1757-shade clean-room D65 CIELAB catalog)**.
+Clean-room, zero-GPL-contamination reference data covering **25 benchmark yarn lines across 12 brands** (skein weights, yardage/meterage, CYC weight categories, fiber blends, and hook sizes) plus **250 representative calibrated reference swatches (10 evenly spaced shades per line from our 1866-shade clean-room D65 CIELAB catalog)**.
 
-> **Full 1,757-Shade Interactive Studio:** Need photo-to-yarn CIEDE2000 color matching across all 1,757 shades, blanket skein calculators with +10% dye-lot buffer, or 3D draped blanket previews? Use **[YarnGrid Studio](https://yarn.cleartoolhub.com)** ([Technical Dossier](https://cleartoolhub.com/workbenches/yarngrid/)).
+> **Full 1,866-Shade Interactive Studio:** Need photo-to-yarn CIEDE2000 color matching across all 1,866 shades, blanket skein calculators with +10% dye-lot buffer, or 3D draped blanket previews? Use **[YarnGrid Studio](https://yarn.cleartoolhub.com)** ([Technical Dossier](https://cleartoolhub.com/workbenches/yarngrid/)).
 
 ## Calibration Methodology
 
@@ -25,12 +25,12 @@ Digital yarn matching often fails when naive averaging includes dark ply crevice
 | Paintbox Yarns Simply DK | DK (#3) | 100 | 276m / 302yd | Acrylic | 4 | 85 |
 | Paintbox Yarns Cotton DK | DK (#3) | 50 | 125m / 137yd | Cotton | 4 | 81 |
 | Paintbox Yarns Simply Aran | Aran (#4) | 100 | 184m / 201yd | Acrylic | 5 | 65 |
-| Red Heart Super Saver | Worsted (#4) | 198 | 333m / 364yd | Acrylic | 5.5 | 69 |
-| Caron Simply Soft | Worsted (#4) | 170 | 288m / 315yd | Acrylic | 5 | 48 |
-| Caron One Pound | Worsted (#4) | 454 | 742m / 812yd | Acrylic | 5 | 46 |
-| Bernat Blanket | Super Bulky (#6) | 300 | 201m / 220yd | Chenille | 8 | 38 |
+| Red Heart Super Saver | Worsted (#4) | 198 | 333m / 364yd | Acrylic | 5.5 | 67 |
+| Caron Simply Soft | Worsted (#4) | 170 | 288m / 315yd | Acrylic | 5 | 51 |
+| Caron One Pound | Worsted (#4) | 454 | 742m / 812yd | Acrylic | 5 | 48 |
+| Bernat Blanket | Super Bulky (#6) | 300 | 201m / 220yd | Chenille | 8 | 61 |
 | Lion Brand Heartland | Worsted (#4) | 142 | 230m / 251yd | Acrylic | 6 | 56 |
-| Lion Brand Pound of Love | Worsted (#4) | 454 | 932m / 1020yd | Acrylic | 5.5 | 52 |
+| Lion Brand Pound of Love | Worsted (#4) | 454 | 932m / 1020yd | Acrylic | 6 | 52 |
 
 ## Benchmark Preview: Calibrated CIELAB Swatch Samples
 

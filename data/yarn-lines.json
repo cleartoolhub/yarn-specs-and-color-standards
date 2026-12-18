@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "datasetId": "commercial-yarn-physical-specs",
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "license": "CC-BY-NC-4.0",
   "maintainer": "ClearToolHub",
   "sourceWorkbench": "https://yarn.cleartoolhub.com",
@@ -111,7 +111,7 @@
       "fiberCategory": "Acrylic",
       "recommendedHookMm": 5.5,
       "careInstructions": "Machine wash warm; tumble dry; do not bleach or iron.",
-      "fullCatalogColorwayCount": 69
+      "fullCatalogColorwayCount": 67
     },
     {
       "id": "caron-simply-soft",
@@ -126,7 +126,7 @@
       "fiberCategory": "Acrylic",
       "recommendedHookMm": 5,
       "careInstructions": "Machine wash gentle; tumble dry low.",
-      "fullCatalogColorwayCount": 48
+      "fullCatalogColorwayCount": 51
     },
     {
       "id": "caron-one-pound",
@@ -141,7 +141,7 @@
       "fiberCategory": "Acrylic",
       "recommendedHookMm": 5,
       "careInstructions": "Machine wash warm; tumble dry low.",
-      "fullCatalogColorwayCount": 46
+      "fullCatalogColorwayCount": 48
     },
     {
       "id": "bernat-blanket",
@@ -152,11 +152,11 @@
       "skeinWeightG": 300,
       "skeinLengthM": 201,
       "skeinLengthYd": 220,
-      "fiberContent": "100% Polyester Chenille",
+      "fiberContent": "100% Polyester (Chenille)",
       "fiberCategory": "Chenille",
       "recommendedHookMm": 8,
       "careInstructions": "Machine wash cool gentle; tumble dry low; do not iron.",
-      "fullCatalogColorwayCount": 38
+      "fullCatalogColorwayCount": 61
     },
     {
       "id": "lion-brand-heartland",
@@ -184,7 +184,7 @@
       "skeinLengthYd": 1020,
       "fiberContent": "100% Premium Acrylic",
       "fiberCategory": "Acrylic",
-      "recommendedHookMm": 5.5,
+      "recommendedHookMm": 6,
       "careInstructions": "Machine wash warm; tumble dry medium.",
       "fullCatalogColorwayCount": 52
     },
@@ -196,12 +196,12 @@
       "weightCategoryNumber": 4,
       "skeinWeightG": 100,
       "skeinLengthM": 170,
-      "skeinLengthYd": 186,
+      "skeinLengthYd": 185,
       "fiberContent": "100% Mercerized Cotton",
       "fiberCategory": "Cotton",
       "recommendedHookMm": 4,
       "careInstructions": "Machine wash warm; tumble dry medium; do not bleach.",
-      "fullCatalogColorwayCount": 71
+      "fullCatalogColorwayCount": 54
     },
     {
       "id": "lion-brand-basic-stitch",
@@ -214,9 +214,9 @@
       "skeinLengthYd": 185,
       "fiberContent": "100% Anti-Pilling Acrylic",
       "fiberCategory": "Acrylic",
-      "recommendedHookMm": 5.5,
+      "recommendedHookMm": 5,
       "careInstructions": "Machine wash warm; tumble dry low.",
-      "fullCatalogColorwayCount": 58
+      "fullCatalogColorwayCount": 51
     },
     {
       "id": "hobbii-friends-cotton-8-4",
@@ -274,7 +274,7 @@
       "skeinLengthYd": 191,
       "fiberContent": "100% HB Acrylic",
       "fiberCategory": "Acrylic",
-      "recommendedHookMm": 4,
+      "recommendedHookMm": 5,
       "careInstructions": "Machine wash at 30C gentle; dry flat; do not tumble dry.",
       "fullCatalogColorwayCount": 60
     },
@@ -351,22 +351,22 @@
       "fiberCategory": "Wool",
       "recommendedHookMm": 4.5,
       "careInstructions": "Machine wash cool gentle cycle; tumble dry low.",
-      "fullCatalogColorwayCount": 100
+      "fullCatalogColorwayCount": 206
     },
     {
       "id": "yarnart-jeans",
       "brand": "YarnArt",
       "name": "Jeans",
-      "weightClass": "DK",
-      "weightCategoryNumber": 3,
+      "weightClass": "Sport",
+      "weightCategoryNumber": 2,
       "skeinWeightG": 50,
       "skeinLengthM": 160,
-      "skeinLengthYd": 175,
+      "skeinLengthYd": 174,
       "fiberContent": "55% Cotton, 45% Polyacrylic",
       "fiberCategory": "Blend",
       "recommendedHookMm": 3.5,
       "careInstructions": "Machine wash at 30C gentle; dry flat; do not tumble dry.",
-      "fullCatalogColorwayCount": 64
+      "fullCatalogColorwayCount": 65
     },
     {
       "id": "knit-picks-brava-worsted",
