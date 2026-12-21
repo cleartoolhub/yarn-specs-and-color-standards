@@ -1,0 +1,40 @@
+{
+  "title": "Yarn Physical Specifications and D65 CIELAB Calibrated Color Swatches",
+  "upload_type": "dataset",
+  "description": "Clean-room yarn physical specs (25 benchmark lines, 12 brands) and 250 D65 CIELAB calibrated swatch reference samples from our 1,866-shade catalog (JSON + CSV, CC BY-NC 4.0).",
+  "access_right": "open",
+  "license": "cc-by-nc-4.0",
+  "creators": [
+    {
+      "name": "ClearToolHub Maintainers",
+      "affiliation": "ClearToolHub"
+    }
+  ],
+  "keywords": [
+    "crochet",
+    "knitting",
+    "yarn",
+    "color-science",
+    "cielab",
+    "dataset"
+  ],
+  "communities": [
+    {
+      "identifier": "cleartoolhub"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://yarn.cleartoolhub.com",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://cleartoolhub.com",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 {
   "name": "@cleartoolhub/yarn-specs-and-color-standards",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
-  "description": "Clean-room physical yarn specifications (25 benchmark lines, 12 brands) and D65 CIELAB calibrated yarn color reference samples powering YarnGrid Studio.",
+  "description": "Clean-room yarn physical specs (25 benchmark lines, 12 brands) and 250 D65 CIELAB calibrated swatch reference samples from our 1,866-shade catalog (JSON + CSV, CC BY-NC 4.0).",
   "homepage": "https://yarn.cleartoolhub.com",
   "license": "CC-BY-NC-4.0",
   "scripts": {
